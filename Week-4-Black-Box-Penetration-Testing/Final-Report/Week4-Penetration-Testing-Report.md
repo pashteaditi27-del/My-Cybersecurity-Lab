@@ -80,3 +80,38 @@ This metadata provided an important clue for further investigation.
 ### M3: Critical Data Exposure
 
 During this milestone, I examined the database backup available in the authorized lab environment
+
+## 4. Risk Rating
+
+The overall risk level for this assessment is **High** because confidential hospital information was found in the database backup.
+
+| Finding | Risk Level | Reason |
+|---|---|---|
+| SQL-related warning | Medium | Further testing is needed to confirm whether it indicates a vulnerability. |
+| PDF metadata exposure | Medium | Internal information was visible in document properties. |
+| Database backup exposure | High | Confidential employee salary and shareholder information was exposed. |
+
+### Overall Risk: High
+
+The database backup exposure is the most serious finding because it contained confidential employee and shareholder records.
+
+## 5. Recommendations and Remediation
+
+The following security improvements are recommended:
+
+1. Remove database backups from publicly accessible directories.
+2. Store backup files in secure locations with restricted access.
+3. Use strong authentication and access controls.
+4. Encrypt database backups to protect confidential information.
+5. Validate and sanitize website input to reduce SQL injection risks.
+6. Remove sensitive information from PDF metadata before sharing documents.
+7. Regularly review server permissions and access logs.
+8. Investigate whether confidential information was accessed by unauthorized users.
+
+## Conclusion
+
+This assessment helped me understand how website reconnaissance, PDF analysis and metadata inspection can reveal important security issues.
+
+The most serious finding was the exposure of confidential employee salary and shareholder information in a database backup.
+
+All testing was performed within the authorized educational lab environment.
